@@ -31,8 +31,8 @@ Inspired by the [Programmers Blockchain Java Tutorial](https://medium.com/progra
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/SebastienPannatier/Java-Blockchain.git
+   cd Java-Blockchain
    ```
 
 2. **Compile and run:**
