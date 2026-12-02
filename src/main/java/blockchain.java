@@ -14,4 +14,25 @@ public class blockchain {
         String blockchainJson = new GsonBuilder().setPrettyPrinting().create().toJson(blockChain);
         System.out.println(blockchainJson);
     }
+
+    public static boolean isChainValid(){
+        Block currentBlock;
+        Block previousBlock;
+
+        for(int i = 1; i<blockChain.size(); i++){
+            currentBlock = blockChain.get(i);
+            previousBlock = blockchain.blockChain.get(i-1);
+
+            if(currentBlock.hash.equals(currentBlock.calculateHash())){
+                System.out.println("Current Hashes not equal");
+                return false;
+            }
+
+            if(!previousBlock.hash.equals(currentBlock.previousHash)){
+                System.out.println("Previous Hashes not equal");
+                return false;
+            }
+        }
+        return true;
+    }
 }
